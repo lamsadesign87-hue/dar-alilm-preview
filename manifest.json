@@ -1,0 +1,23 @@
+{
+  "name": "مدرسة وروضة دار العلم الخاصة",
+  "short_name": "دار العلم",
+  "description": "معاينة المنصة التعليمية - مدرسة وروضة دار العلم الخاصة",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b5a3c",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
